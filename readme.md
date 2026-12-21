@@ -1,4 +1,4 @@
 # git course
 This is our first git complete course
-# This is change from feature branch
-# thish feature 2
+# this is from bug branch
+# the changes in bug2
